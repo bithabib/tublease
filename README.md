@@ -74,7 +74,7 @@ This eliminates the need for 5+ full custom modules compared to Community editio
 
 ---
 
-### 3. Quotations (Pages 4, 15-16)
+### 3. Quotations (Pages 4, 15-16) --> Quote needed some customization 
 
 **Odoo Modules:** `sale_management` + `sale_subscription` + `sign`
 
