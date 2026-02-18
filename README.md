@@ -23,7 +23,7 @@ This eliminates the need for 5+ full custom modules compared to Community editio
 
 ### 1. CRM & Lead Management (Pages 10-14)
 
-**Odoo Modules:** `crm` + `whatsapp` (Enterprise)
+**Odoo Modules:** `crm` + `whatsapp` (Enterprise) --> Messaging and lead generate 
 
 | Requirement | Odoo Coverage | Custom Work |
 |---|---|---|
